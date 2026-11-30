@@ -1,0 +1,31 @@
+# Sanjay Poola — Portfolio
+
+> Product Builder & Creative Technologist crafting interactive WebGL/3D web experiences and practical AI automations.
+
+## About
+Sanjay Poola is a product builder and creative technologist focused on taking ideas from prototype to production across frontend engineering, interactive 3D web experiences, and AI workflow automation. Currently seeking AI and automation internships.
+
+## Projects
+- **SiteCraft UI**: Reusable library of modern, glassmorphic page templates and AI-ready prompts for fast web launches.
+  - Tech Stack: React, TailwindCSS, Glassmorphism, UI/UX
+  - Live: https://sitecraft-ui.vercel.app/
+  - GitHub: https://github.com/sanjay032007/sitecraft
+- **Glow Finger Draw**: No-contact computer vision drawing experience using MediaPipe hand tracking and the HTML5 Canvas API.
+  - Tech Stack: MediaPipe, Computer Vision, Canvas API, Interactive Art
+  - Live: https://glow-finger.vercel.app/
+  - GitHub: https://github.com/sanjay032007/glow-finger
+- **Instagram Tech Bot**: Autonomous AI news curation pipeline that discovers tech news, drafts LLM captions, generates graphics, and publishes via the Instagram Graph API.
+  - Tech Stack: LLM Integration, Automation, Graph API, System Architecture
+  - Live Feed: https://www.instagram.com/planexon01/
+  - GitHub: https://github.com/sanjay032007/instagram-tech-bot
+
+## Skills
+- Frontend & 3D Web: Vue, React, Three.js, WebGL, TailwindCSS, HTML5 Canvas, UI/UX
+- AI & Automation: LLM Integration, MediaPipe Computer Vision, Instagram Graph API, Workflow Automation
+
+## Links & Contact
+- Portfolio: https://portfolio-jade-three-27.vercel.app/
+- Email: mailto:sanjaypoola1@gmail.com
+- GitHub: https://github.com/sanjay032007
+- LinkedIn: https://www.linkedin.com/in/sanjay-poola-30866236b/
+- Instagram: https://www.instagram.com/planexon01/

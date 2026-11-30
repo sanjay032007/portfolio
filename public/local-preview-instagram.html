@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>@planexon01 - Instagram</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body, html {
+      height: 100%;
+      background: #0b0f17;
+      color: #f8fafc;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      overflow: hidden;
+    }
+    .ig-shell {
+      max-width: 720px;
+      height: 100%;
+      margin: 0 auto;
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .ig-header {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .ig-avatar {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #f59e0b, #ec4899, #6366f1);
+      padding: 3px;
+      flex-shrink: 0;
+    }
+    .ig-avatar-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 20px;
+      color: #f8fafc;
+      letter-spacing: -0.02em;
+    }
+    .ig-meta { flex: 1; min-width: 0; }
+    .ig-top-row { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
+    .ig-handle { font-size: 16px; font-weight: 700; }
+    .ig-badge {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.16);
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+    .ig-stats { display: flex; gap: 18px; font-size: 12px; color: #94a3b8; margin-bottom: 6px; }
+    .ig-stats strong { color: #f8fafc; }
+    .ig-bio { font-size: 12px; color: #cbd5e1; line-height: 1.4; }
+    .ig-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      flex: 1;
+      min-height: 0;
+    }
+    .ig-post {
+      border-radius: 10px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid rgba(255,255,255,0.08);
+      position: relative;
+      overflow: hidden;
+    }
+    .ig-post:nth-child(1) { background: linear-gradient(145deg, #172554, #0f172a); }
+    .ig-post:nth-child(2) { background: linear-gradient(145deg, #3b0764, #0f172a); }
+    .ig-post:nth-child(3) { background: linear-gradient(145deg, #064e3b, #0f172a); }
+    .ig-post:nth-child(4) { background: linear-gradient(145deg, #451a03, #0f172a); }
+    .ig-post:nth-child(5) { background: linear-gradient(145deg, #1e1b4b, #0f172a); }
+    .ig-post:nth-child(6) { background: linear-gradient(145deg, #4c0519, #0f172a); }
+    .post-tag {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #eab308;
+    }
+    .post-title {
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #f8fafc;
+    }
+    .post-meta {
+      font-size: 10px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <div class="ig-shell">
+    <div class="ig-header">
+      <div class="ig-avatar"><div class="ig-avatar-inner">PX</div></div>
+      <div class="ig-meta">
+        <div class="ig-top-row">
+          <span class="ig-handle">@planexon01</span>
+          <span class="ig-badge">Auto-Published</span>
+        </div>
+        <div class="ig-stats">
+          <span><strong>142</strong> posts</span>
+          <span><strong>AI &amp; Tech</strong> daily</span>
+          <span><strong>Graph API</strong> v21</span>
+        </div>
+        <div class="ig-bio">Autonomous tech &amp; AI news curation. Powered by LLM summarization + automated carousel generation.</div>
+      </div>
+    </div>
+    <div class="ig-grid">
+      <div class="ig-post">
+        <span class="post-tag">AI Agents</span>
+        <span class="post-title">Autonomous Workflows Hit Production Scale</span>
+        <span class="post-meta">Carousel · 6 slides</span>
+      </div>
+      <div class="ig-post">
+        <span class="post-tag">WebGL</span>
+        <span class="post-title">Real-Time 3D Interfaces in the Browser</span>
+        <span class="post-meta">Carousel · 5 slides</span>
+      </div>
+      <div class="ig-post">
+        <span class="post-tag">Vision</span>
+        <span class="post-title">Zero-Latency Hand Tracking With MediaPipe</span>
+        <span class="post-meta">Carousel · 4 slides</span>
+      </div>
+      <div class="ig-post">
+        <span class="post-tag">Open Source</span>
+        <span class="post-title">Local Models Catch Up on Reasoning Benchmarks</span>
+        <span class="post-meta">Carousel · 7 slides</span>
+      </div>
+      <div class="ig-post">
+        <span class="post-tag">Systems</span>
+        <span class="post-title">Designing Resilient API Pipelines</span>
+        <span class="post-meta">Carousel · 5 slides</span>
+      </div>
+      <div class="ig-post">
+        <span class="post-tag">Frontend</span>
+        <span class="post-title">60 FPS Scroll Choreography Patterns</span>
+        <span class="post-meta">Carousel · 6 slides</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
