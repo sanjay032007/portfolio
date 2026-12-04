@@ -1236,9 +1236,9 @@ function build3DWorkspace() {
   powerLed.position.set(1.05, 0.23, -0.048);
   monitorGroup.add(powerLed);
 
-  // Create CSS3D Iframe for the screen
+  // Create CSS3D Iframe for the screen (defer external URL load slightly so it doesn't compete with initial paint)
   const iframe = document.createElement('iframe');
-  iframe.src = 'https://sitecraft-ui.vercel.app/';
+  iframe.loading = 'lazy';
   iframe.style.width = '1024px';
   iframe.style.height = '605px';
   iframe.style.border = 'none';
@@ -1246,6 +1246,9 @@ function build3DWorkspace() {
   iframe.style.display = 'block';
   iframe.style.opacity = '1';
   iframe.id = 'screen-iframe';
+  setTimeout(() => {
+    if (!iframe.src) iframe.src = 'https://sitecraft-ui.vercel.app/';
+  }, 900);
 
   cssObject = new THREE.CSS3DObject(iframe);
   // Scale to fit screenGeo size (2.2 x 1.3 units)

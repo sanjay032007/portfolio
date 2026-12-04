@@ -1,7 +1,6 @@
 <script setup>
 import { onMounted, ref } from 'vue'
 import HeroSection from './components/HeroSection.vue'
-import { initPortfolio } from './script.js'
 
 const openMobileProject = ref(null)
 const toggleMobileProject = (projectId) => {
@@ -9,8 +8,20 @@ const toggleMobileProject = (projectId) => {
 }
 
 onMounted(() => {
-  // Trigger the 3D Cozy Workspace and starlit narrative engine after mounting
-  initPortfolio()
+  // Dismiss initial loader immediately after Vue mounts so FCP/LCP is instant
+  requestAnimationFrame(() => {
+    const loader = document.getElementById('site-loader')
+    if (loader) {
+      loader.style.opacity = '0'
+      loader.style.pointerEvents = 'none'
+      setTimeout(() => { if (loader.parentNode) loader.parentNode.removeChild(loader) }, 350)
+    }
+  })
+
+  // Load and initialize the 3D WebGL workspace asynchronously without blocking first paint
+  import('./script.js').then(({ initPortfolio }) => {
+    initPortfolio()
+  })
 })
 </script>
 
@@ -382,11 +393,5 @@ onMounted(() => {
   <div id="assistant-bubble" class="assistant-bubble hidden" aria-live="polite">
     <div class="bubble-text">Hi! I'm your dev companion. Click any project on the screen to view details!</div>
     <div class="bubble-arrow"></div>
-  </div>
-
-  <!-- Loading Screen -->
-  <div id="site-loader" style="position:fixed;inset:0;background:#05070f;z-index:9999;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:16px;transition:opacity 0.6s ease">
-    <div style="width:48px;height:48px;border:3px solid rgba(234,179,8,0.2);border-top-color:#eab308;border-radius:50%;animation:spin 0.8s linear infinite"></div>
-    <span style="color:#eab308;font-family:sans-serif;font-size:13px;letter-spacing:2px;opacity:0.7">LOADING</span>
   </div>
 </template>
